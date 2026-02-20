@@ -1,3 +1,8 @@
+---
+name: tutor_evaluate
+description: Evaluate student mastery level on each knowledge point in a topic using adaptive questioning.
+---
+
 # Skill: tutor_evaluate
 
 ## Overview

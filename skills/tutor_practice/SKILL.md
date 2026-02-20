@@ -1,3 +1,8 @@
+---
+name: tutor_practice
+description: Practice mode - adaptively generate questions to improve mastery, focusing on weaker knowledge points.
+---
+
 # Skill: tutor_practice
 
 ## Overview

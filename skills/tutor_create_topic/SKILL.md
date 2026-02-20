@@ -1,3 +1,8 @@
+---
+name: tutor_create_topic
+description: Create a math learning topic with defined knowledge points and mastery criteria.
+---
+
 # Skill: tutor_create_topic
 
 ## Overview
