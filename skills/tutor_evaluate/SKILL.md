@@ -78,3 +78,4 @@ Example:
 - Maximum 20 questions total
 - Adaptive after each answer
 - Must evaluate ALL knowledge points if possible
+- ALWAYS include the full problem statement text in the question prompt - do not just say "your answer" or "solve this"

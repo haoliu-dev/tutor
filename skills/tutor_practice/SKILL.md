@@ -57,3 +57,4 @@ Provide summary:
 - Single-select questions only
 - Focus on weaker points first
 - Update evaluation.md on completion
+- ALWAYS include the full problem statement text in the question prompt - do not just say "your answer" or "solve this"
