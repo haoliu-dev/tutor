@@ -1,0 +1,3 @@
+# topics folder for scope and evaluation, should not tracked in version control
+topics/
+.worktrees/
