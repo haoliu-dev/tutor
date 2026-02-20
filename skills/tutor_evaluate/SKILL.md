@@ -79,3 +79,4 @@ Example:
 - Adaptive after each answer
 - Must evaluate ALL knowledge points if possible
 - ALWAYS include the full problem statement text in the question prompt - do not just say "your answer" or "solve this"
+- Options must be plain text without any description, explanation, or hint - do NOT include any subtitle or additional text that could help identify the correct answer
