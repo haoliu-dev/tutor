@@ -53,19 +53,22 @@ for each knowledge point:
 Create file: `topics/{topic}/evaluation.md`
 
 Example:
+
 ```markdown
 # Evaluation: Quadratic Equations
+
 # Date: 2026-02-19
 
 ## Knowledge Point Mastery
 
-| Knowledge Point | Level | Questions | Correct % |
-|----------------|-------|-----------|-----------|
-| Identifying Quadratic Equations | B | 4 | 75% |
-| Solving by Factoring | C | 5 | 60% |
-| Quadratic Formula | A | 3 | 100% |
+| Knowledge Point                 | Level | Questions | Correct % |
+| ------------------------------- | ----- | --------- | --------- |
+| Identifying Quadratic Equations | B     | 4         | 75%       |
+| Solving by Factoring            | C     | 5         | 60%       |
+| Quadratic Formula               | A     | 3         | 100%      |
 
 ## Summary
+
 - A: 1 points
 - B: 1 points
 - C: 1 points
@@ -79,4 +82,4 @@ Example:
 - Adaptive after each answer
 - Must evaluate ALL knowledge points if possible
 - ALWAYS include the full problem statement text in the question prompt - do not just say "your answer" or "solve this"
-- When presenting options with the question tool, use ONLY labels (A, B, C, D) with no descriptions, explanations, or hint text - the options should be presented as plain answer choices
+- When presenting options with the question tool, use ONLY labels (A, B, C, D) and option answer text itself with no descriptions, explanations, or hint text - the options should be presented as plain answer choices

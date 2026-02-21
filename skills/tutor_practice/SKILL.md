@@ -38,6 +38,7 @@ Priority order:
 ## Adaptive Algorithm
 
 Same as tutor_evaluate:
+
 - Start medium difficulty
 - Correct → harder
 - Incorrect → easier
@@ -47,6 +48,7 @@ Same as tutor_evaluate:
 Update file: `topics/{topic}/evaluation.md`
 
 Provide summary:
+
 - Which knowledge points improved
 - Which remained static
 - Final mastery breakdown
@@ -58,4 +60,4 @@ Provide summary:
 - Focus on weaker points first
 - Update evaluation.md on completion
 - ALWAYS include the full problem statement text in the question prompt - do not just say "your answer" or "solve this"
-- When presenting options with the question tool, use ONLY labels (A, B, C, D) with no descriptions, explanations, or hint text - the options should be presented as plain answer choices
+- When presenting options with the question tool, use ONLY labels (A, B, C, D) and option answer text itself with no descriptions, explanations, or hint text - the options should be presented as plain answer choices
