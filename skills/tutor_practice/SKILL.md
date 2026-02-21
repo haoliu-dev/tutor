@@ -58,4 +58,4 @@ Provide summary:
 - Focus on weaker points first
 - Update evaluation.md on completion
 - ALWAYS include the full problem statement text in the question prompt - do not just say "your answer" or "solve this"
-- Options must be plain text without any description, explanation, or hint - do NOT include any subtitle or additional text that could help identify the correct answer
+- When presenting options with the question tool, use ONLY labels (A, B, C, D) with no descriptions, explanations, or hint text - the options should be presented as plain answer choices
