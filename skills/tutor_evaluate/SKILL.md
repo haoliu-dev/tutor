@@ -13,9 +13,13 @@ Evaluate student mastery level on each knowledge point in a topic using adaptive
 
 User wants to assess their current understanding of a math topic.
 
+## Path Convention
+
+All file paths (e.g., `topics/{topic}/scope.md`) are relative to the project root directory. When using glob or read tools, use absolute paths or ensure the working directory is set correctly.
+
 ## Workflow
 
-1. If topic not specified, ask user to select from available topics in `topics/` directory
+1. If topic not specified, list available topics using `ls topics/` to see existing topics
 2. Read `topics/{topic}/scope.md` to get knowledge points
 3. For each knowledge point:
    - Start with medium difficulty question

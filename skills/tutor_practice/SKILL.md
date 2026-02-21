@@ -13,9 +13,13 @@ Practice mode - adaptively generate questions to improve mastery, focusing on we
 
 User wants to practice and improve their understanding of a math topic.
 
+## Path Convention
+
+All file paths (e.g., `topics/{topic}/evaluation.md`) are relative to the project root directory. When using glob or read tools, use absolute paths or ensure the working directory is set correctly.
+
 ## Workflow
 
-1. If topic not specified, ask user to select from available topics
+1. If topic not specified, list available topics using `ls topics/` to see existing topics
 2. Read `topics/{topic}/evaluation.md` to get current mastery levels
 3. Read `topics/{topic}/scope.md` for knowledge point details
 4. Prioritize practice by current level: D first, then C, then B
